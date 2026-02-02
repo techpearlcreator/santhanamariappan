@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santhanamariappan.github.io/portfolio/sitemap.xml

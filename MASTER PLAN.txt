@@ -1,0 +1,272 @@
+MASTER PLAN
+Portfolio Website Using Video Template + Resume Content
+
+(With Project Tracker & Phase-by-Phase Execution)
+
+🧠 CORE IDEA (Reframed Clearly)
+
+Goal:
+Create a personal portfolio website by redesigning an existing video-based website template, using resume data for content, and adding a Project Tracker module to monitor development progress.
+
+PHASE 0: INPUTS & PREPARATION
+📥 Inputs You Already Have
+
+✅ Downloaded video-based website template
+
+✅ Brother’s resume (PDF/DOC)
+
+✅ Internship: Startup TN – 6 Months
+
+📁 Project Folder Structure
+portfolio/
+│
+├── assets/
+│   ├── videos/
+│   ├── images/
+│   ├── icons/
+│
+├── css/
+├── js/
+├── sections/
+│
+├── project-tracker/
+│
+├── index.html
+└── README.md
+
+PHASE 1: TEMPLATE ANALYSIS (IMPORTANT)
+🎯 Objective
+
+Understand how the video template works before editing anything.
+
+Tasks
+
+Identify:
+
+Video background / hero section
+
+Animation libraries used
+
+Section structure
+
+Remove unwanted demo content
+
+Keep:
+
+Layout
+
+Animations
+
+Video effects
+
+Output
+
+✔ Clean base template
+✔ No placeholder/demo text
+
+PHASE 2: CONTENT MAPPING (Resume → Website)
+🎯 Objective
+
+Map resume data to website sections.
+
+Resume → Website Mapping
+Resume Section	Website Section
+Name & Role	Hero Section
+Career Summary	About Me
+Internship	Experience Timeline
+Skills	Skills Grid
+Projects	Project Cards
+Certifications	Achievements
+Contact Info	Contact Section
+Output
+
+✔ Clear content plan
+✔ No design work yet
+
+PHASE 3: UI REDESIGN (Match Video Template)
+🎯 Objective
+
+Redesign content to fit the video template style.
+
+Design Rules
+
+Keep video background
+
+Minimal text on video
+
+Use cards for content
+
+Dark overlay for readability
+
+Sections to Build
+
+Hero (Video Background)
+
+About Me
+
+Internship Experience
+
+Skills
+
+Projects
+
+Achievements
+
+Contact
+
+Output
+
+✔ Visual consistency
+✔ Resume content fits template
+
+PHASE 4: PROJECT TRACKER MODULE (SPECIAL FEATURE)
+🎯 Objective
+
+Add a Project Tracker to monitor development progress.
+
+Tracker Features
+
+Project name
+
+Phase
+
+Status
+
+Progress %
+
+Last updated
+
+Tracker UI (Example)
+Project: Portfolio Website
+Phase: UI Development
+Status: In Progress
+Progress: 60%
+
+Tracker Phases
+
+Planning
+
+Template Cleanup
+
+Content Integration
+
+UI Redesign
+
+Animations
+
+Testing
+
+Deployment
+
+Output
+
+✔ Internal dashboard
+✔ Real-world project management feel
+
+PHASE 5: PHASE-WISE DEVELOPMENT PLAN
+📌 Phase 1 – Planning
+
+Define sections
+
+Prepare resume content
+
+Freeze structure
+
+📌 Phase 2 – Template Customization
+
+Replace demo video
+
+Adjust colors & fonts
+
+Fix layout issues
+
+📌 Phase 3 – Content Integration
+
+Add resume data
+
+Internship timeline
+
+Skills & projects
+
+📌 Phase 4 – Enhancements
+
+Smooth scroll
+
+Hover effects
+
+Optional gravity/particles
+
+📌 Phase 5 – Project Tracker Integration
+
+Tracker UI
+
+Status updates
+
+Phase completion check
+
+📌 Phase 6 – Testing
+
+Mobile responsiveness
+
+Performance
+
+Cross-browser check
+
+📌 Phase 7 – Deployment
+
+GitHub + Netlify
+
+Custom domain (optional)
+
+PHASE 6: MASTER REDESIGNED PROMPT (THIS IS WHAT YOU ASKED FOR)
+✅ FINAL REFINED PROMPT
+Redesign a personal portfolio website using an existing video-based website template.
+
+Requirements:
+- Preserve the video hero layout and animations from the template
+- Replace all demo content with details taken from a provided resume
+- Structure the site as a professional portfolio:
+  - Hero section with video background
+  - About Me
+  - Internship Experience (Startup TN – 6 months)
+  - Skills
+  - Projects
+  - Achievements
+  - Contact
+
+Additional Features:
+- Create a Project Tracker module to monitor development progress
+- The tracker should show:
+  - Project phase
+  - Status (Pending / In Progress / Completed)
+  - Progress percentage
+- Follow a phase-by-phase development approach:
+  - Planning
+  - Template Cleanup
+  - Content Integration
+  - UI Redesign
+  - Enhancements
+  - Testing
+  - Deployment
+
+Tech Stack:
+- HTML, CSS, JavaScript
+- Reuse animations from the template
+- Keep the design clean, modern, and recruiter-friendly
+
+Output:
+- Responsive portfolio website
+- Resume-driven content
+- Integrated project tracker
+
+PHASE 7: BONUS (If You Want Extra Impact)
+
+Optional add-ons:
+
+Dark/Light mode toggle
+
+Internship timeline animation
+
+“Download Resume” button
+
+Hidden birthday easter egg 🎂
